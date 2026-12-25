@@ -1,0 +1,10 @@
+{
+  "name": "apify-n8n-starter-kits",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Importable n8n workflows + zero-dependency CLI for TivoKit's public Apify Actors (ATS jobs, sitemap/llms.txt AI-readiness, vendor security posture, HN buying intent).",
+  "license": "MIT",
+  "bin": { "run-actor": "run-actor.mjs" },
+  "engines": { "node": ">=20" },
+  "scripts": { "demo": "node run-actor.mjs --help" }
+}
